@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Routes List</title>
+</head>
+<body>
+
+<h1>All Routes</h1>
+
+<table border="1">
+    <tr>
+        <th>Origin</th>
+        <th>Destination</th>
+        <th>Duration (min)</th>
+    </tr>
+
+    {% for route in routes %}
+    <tr>
+        <td>{{ route.origin }}</td>
+        <td>{{ route.destination }}</td>
+        <td>{{ route.duration }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="3">No routes available</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
